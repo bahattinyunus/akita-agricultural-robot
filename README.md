@@ -7,6 +7,9 @@
 
 # KIRLANGIÇ - Autonomous Weed Removal Robot
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <div align="center">
   <img src="images/banner.png" alt="KIRLANGIÇ Project Banner" width="100%" />
   <br />
